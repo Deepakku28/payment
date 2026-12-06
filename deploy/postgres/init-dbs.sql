@@ -1,0 +1,15 @@
+CREATE DATABASE customer_kyc_db;
+CREATE DATABASE payment_methods_db;
+CREATE DATABASE wallet_ledger_db;
+CREATE DATABASE transfer_saga_db;
+CREATE DATABASE settlement_payout_db;
+CREATE DATABASE fx_treasury_db;
+CREATE DATABASE risk_fraud_db;
+CREATE DATABASE refund_reversal_db;
+CREATE DATABASE dispute_chargeback_db;
+CREATE DATABASE subscriptions_billing_db;
+CREATE DATABASE split_escrow_db;
+CREATE DATABASE notification_db;
+CREATE DATABASE outbound_webhook_db;
+CREATE DATABASE reconciliation_audit_db;
+CREATE DATABASE auth_db;
